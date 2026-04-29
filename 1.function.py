@@ -12,8 +12,9 @@ def minus(c , d):
 print(minus(10,7))
 # 3. Write a function named 'multiply' that takes two numbers and returns the result.
 def multiply(e , f):
-    return e * f
+    return e * f 
 print(multiply(10,7))
+multiply(10,7)
 # 4. Write a function named 'divide' that takes two numbers and returns the result.
 def divide(x , y):
     return x / y
